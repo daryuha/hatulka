@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - ХАТУЛЬКА</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="cursk.css">
+
+</head>
+<body>
+
+    <div class="container">
+        <h1 style="font-size: 45px; margin: 0;">ХАТУЛ<span style="color: beige;">Ь</span>КА</h1>
+        <div class="box"><a href="cursk.html">Главная</a></div>
+        <div class="box"><a href="catalog.php">Каталог</a></div>
+        <div class="box"><a href="onas.html">О нас</a></div>
+        <div class="box"><a href="kontakt.html">Контакты</a></div>
+        <div class="box"><a href="logout.php">Вход</a></div>
+    </div><!--шапка-->
+
+    <div class="lol">
+        <div>
+            <div class="homka">
+                <div class="ham">
+                    <h1>АГЕНТСТВО ЭЛИТНОЙ НЕДВИЖИМОСТИ "ХАТУЛЬКА"</h1>
+                    <span>Помогаем в кратчайшие сроки решить вопрос по покупке недвижимости премиум-сегмента</span>
+                </div>
+                <div class="homoch">
+                    <div class="hotoch">
+                        <img src="картинки\hoto1.jpg" alt="Недвижимость">
+                    </div>
+                    <div class="hotoch">
+                        <img src="картинки\hoto2.jpg" alt="Недвижимость">
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <section>
+            <div class="slider-container">
+                <div class="slider">
+                    <input type="radio" name="slide" id="s1" checked>
+                    <input type="radio" name="slide" id="s2">
+                    <input type="radio" name="slide" id="s3">
+                    
+                    <div class="slides">
+                        <img src="картинки\hoto.webp" alt="Квартира">
+                        <img src="картинки\hatka2.jpg" alt="Квартира">
+                        <img src="картинки\hatka3.jpg" alt="Квартира">
+                    </div>
+                    <div class="label">
+                        <label for="s1">◉</label>
+                        <label for="s2">◉</label>
+                        <label for="s3">◉</label>
+                    </div>
+                </div>
+            </div>
+        </section><!--слайдер-->
+    </div> 
+
+    <h1 style="padding-top: 40px; text-align: center;">Способы покупки у нас</h1>
+    
+    <div class="pokupki">
+        <div class="ipoteka">
+            <h3>Ипотека от 6%</h3>
+            <span>Специальные условия квартир от банков-партнеров с низкой процентной ставкой</span>
+        </div>
+
+        <div class="rassrochka">
+            <h3>Рассрочка</h3>
+            <span>Выгодные условия на приобретение недвижимости</span>
+        </div>
+
+        <div class="trade">
+            <h3>Trade in</h3>
+            <span>Воспользуйтесь возможностью купить квартиру взаимозачетом в жилом комплексе</span>
+        </div>
+
+        <div class="ipoteka">
+            <h3>Купить онлайн</h3>
+            <span>Выбрать квартиру и провести оплату - можно без посещения офиса</span>
+        </div>
+    </div><!--способы покупки-->
+
+    <div class="cartochki">
+        <div class="tovar">
+            <img class="photo" src="картинки\hm1.webp" alt="Квартира">
+            <h5>Квартира 1-комнатная</h5>
+            <span>Ленинский район</span><br><hr>
+            <span>200000 руб.</span>
+        </div>
+        <div class="tovar">
+            <img class="photo" src="картинки\hm2.webp" alt="Квартира">
+            <h5>Квартира 2-х комнатная</h5>
+            <span>Московский район</span><br><hr>
+            <span>3100000 руб.</span>
+        </div>
+        <div class="tovar">
+            <img class="photo" src="картинки\jenih.webp" alt="Квартира">
+            <h5>Квартира 3-х комнатная</h5>
+            <span>Центральный район</span><br><hr>
+            <span>4000000 руб.</span>
+        </div>
+    </div>
+
+    <div>
+        
+
+        <form action="insert.php" method="post">
+            <input class="faa" type="text" name="name" placeholder="Ваше имя">
+            <input class="faa" type="email" name="tel" placeholder="Ваш номер">
+            <button class="foo" type="submit">Отправить</button>
+          </form>
+    </div><!--форма-->
+
+</body>
+</html>

@@ -1,0 +1,547 @@
+* {
+    box-sizing: border-box;
+}
+
+body{
+   font-family: "Tektur", sans-serif;
+   font-optical-sizing: auto;
+   font-style: normal;
+   font-variation-settings: "wdth" 100;
+   margin: 0;
+   padding: 0;
+   overflow-x: hidden;
+   background-color: #f5f5dc;
+}
+
+.container{
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
+    background-color: #a70202;
+    height: 80px;
+    width: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    opacity: 0.95;
+    flex-wrap: wrap;
+    padding: 0 10px;
+}
+
+.box{
+    border-color: beige;
+    border: 3px solid;
+    padding: 8px 12px;
+    border-radius: 30px;
+    font-size: 16px;
+    box-shadow: 5px 5px 10px rgba(71, 70, 70, 0.3);
+    margin-top: 5px;
+    margin-bottom: 5px;
+    color: beige;
+    white-space: nowrap;
+}
+
+.bex{ 
+   display: flex;
+   text-align: center;
+   align-items: center;
+}
+
+a:link{
+   color: beige;
+   text-decoration: none;
+}
+a:hover{
+   color: #ffd700;
+}
+a:visited{
+   color: beige;
+}
+
+/* ОРИГИНАЛЬНОЕ РАСПОЛОЖЕНИЕ ДЛЯ ПК: слева текст+картинки, справа слайдер */
+.lol{
+   display: flex;
+   margin: 40px;
+   gap: 40px;
+}
+
+.homka{
+   display: block;
+   margin-right: 40px;
+}
+
+.ham{
+   margin-top: 40px;
+   margin-bottom: 40px;
+   width: 870px;
+   border: 1px rgb(255, 251, 251) solid;
+   padding: 20px;
+   border-radius: 30px;
+   font-size: 20px;
+   box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+   background-color: #f9f9f9;
+}
+
+.ham h1 {
+    font-size: 24px;
+}
+
+.homoch{
+   display: flex;
+   gap: 40px;
+}
+
+.hotoch{
+   width: 400px;
+   border: 1px rgb(255, 251, 251) solid;
+   padding: 20px;
+   border-radius: 30px;
+   font-size: 20px;
+   box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+   background-color: #f9f9f9;
+}
+
+.hotoch img{
+   width: 100%;
+   border: 1px rgb(255, 251, 251) solid;
+   padding: 5px;
+   border-radius: 30px;
+}
+
+.slider-container {
+   margin-left: 40px;
+   position: relative;
+   max-width: 700px;
+   height: 600px;
+   margin: 0 auto;
+   overflow: hidden;
+   border-radius: 24px;
+   box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.slider { 
+    position: relative; 
+    overflow: hidden; 
+}
+
+.slides { 
+    display: flex; 
+    width: 300%; 
+    transition: 0.5s ease-in-out; 
+}
+
+.slides img { 
+    width: 33.333%;
+    height: 570px;
+    object-fit: cover;
+}
+
+#s1:checked ~ .slides { transform: translateX(0); }
+#s2:checked ~ .slides { transform: translateX(-33.333%); }
+#s3:checked ~ .slides { transform: translateX(-66.666%); }
+
+.slider input{
+   display: none;
+}
+
+label { 
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+label:hover {
+    opacity: 0.7;
+}
+
+.label{
+   text-align: center;
+   font-size: 25px;
+   margin-top: 10px;
+}
+.label label {
+    display: inline-block;
+    margin: 0 5px;
+}
+
+.wap{
+   text-align: center;
+   align-items: center;
+   display: flex;
+}
+
+.pokupki{
+   display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+   justify-content: center;
+   padding: 0 20px;
+}
+
+.ipoteka{
+   width: 220px;
+   border: 1px rgb(255, 251, 251) solid;
+   padding: 20px;
+   border-radius: 30px;
+   font-size: 18px;
+   box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+   background-color: #a70202;
+   color: beige;
+} 
+
+.ipoteka span{
+   font-size: 14px;
+   display: block;
+}
+
+.ipoteka h3{
+   font-size: 24px;
+   font-style: initial;
+   margin-top: 0;
+}
+
+.rassrochka{
+   width: 220px;
+   border: 1px rgb(255, 251, 251) solid;
+   padding: 20px;
+   border-radius: 30px;
+   font-size: 18px;
+   box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+   background-color: beige;
+   color: rgb(0, 0, 0);
+}
+
+.rassrochka h3{
+   font-size: 24px;
+   font-style: initial;
+   margin-top: 0;
+}
+
+.rassrochka span{
+   font-size: 14px;
+   display: block;
+}
+
+.trade{
+   width: 220px;
+   border: 1px rgb(255, 251, 251) solid;
+   padding: 20px;
+   border-radius: 30px;
+   font-size: 18px;
+   box-shadow: 5px 5px 10px rgba(0,0,0,0.3);
+   background-color: #000000;
+   color: beige;
+}
+
+.trade h3{
+   font-size: 24px;
+   font-style: initial;
+   margin-top: 0;
+}
+
+.trade span{
+   font-size: 14px;
+   display: block;
+}
+
+.faa{
+   width: 250px;
+   border: 1px rgb(0, 0, 0) solid;
+   padding: 15px;
+   border-radius: 30px;
+   color: black;
+   margin: 5px;
+   font-family: "Tektur", sans-serif;
+}
+
+.foo{
+   width: 150px;
+   border: 1px rgb(0, 0, 0) solid;
+   padding: 15px;
+   border-radius: 30px;
+   background-color: #a70202;
+   color: beige;
+   font-family: "Tektur", sans-serif;
+   cursor: pointer;
+}
+
+.foo:hover {
+    background-color: #8b0101;
+}
+
+.cartochki{
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 20px;
+   padding: 0 20px;
+}
+
+.tovar{
+   width: 280px;
+   margin: 10px;
+   border: 10px #ffffff solid;
+   box-shadow: 10px 10px 10px 10px rgba(0,0,0,0.3);
+   padding: 20px;
+   border-radius: 30px;
+   background-color: #f9f9f9;
+}
+
+.photo{
+   width: 100%;
+   border: 1px rgb(0, 0, 0) solid;
+   border-radius: 30px;
+}
+
+h1[style*="padding-top: 40px"] {
+    text-align: center;
+    padding: 0 20px;
+}
+
+form {
+    text-align: center;
+    padding: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+
+/* ========== АДАПТАЦИЯ ПОД ПЛАНШЕТЫ (768px) ========== */
+@media(max-width: 768px){
+    .container {
+        gap: 8px;
+        height: auto;
+        min-height: 70px;
+        padding: 8px 5px;
+    }
+    
+    .container h1 {
+        font-size: 32px !important;
+    }
+    
+    .container h1 span {
+        font-size: 32px !important;
+    }
+    
+    .box {
+        font-size: 12px;
+        padding: 5px 10px;
+        border-width: 2px;
+        white-space: nowrap;
+    }
+    
+    .lol {
+        flex-direction: column;
+        margin: 20px;
+        gap: 20px;
+    }
+    
+    .homka {
+        margin-right: 0;
+    }
+    
+    .ham {
+        margin-top: 20px;
+        width: 100%;
+    }
+    
+    .ham h1 {
+        font-size: 20px;
+    }
+    
+    .ham span {
+        font-size: 14px;
+    }
+    
+    .homoch {
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+    
+    .hotoch {
+        width: calc(50% - 10px);
+        min-width: 200px;
+    }
+    
+    .slider-container {
+        margin-left: 0;
+        max-width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+    
+    .slides img {
+        height: 300px;
+    }
+    
+    .label {
+        font-size: 20px;
+    }
+    
+    h1[style*="padding-top: 40px"] {
+        padding-top: 30px !important;
+        font-size: 28px;
+    }
+    
+    .pokupki {
+        gap: 15px;
+    }
+    
+    .ipoteka, .rassrochka, .trade {
+        width: calc(50% - 15px);
+        min-width: 180px;
+    }
+    
+    .tovar {
+        width: calc(50% - 20px);
+        min-width: 220px;
+    }
+}
+
+/* ========== АДАПТАЦИЯ ПОД МОБИЛЬНЫЕ ТЕЛЕФОНЫ (480px) ========== */
+@media(max-width: 480px){
+    .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 6px;
+        padding: 6px 5px;
+    }
+    
+    .container h1 {
+        font-size: 22px !important;
+        width: 100%;
+        text-align: center;
+        margin-bottom: 5px !important;
+    }
+    
+    .container h1 span {
+        font-size: 22px !important;
+    }
+    
+    .box {
+        font-size: 10px;
+        padding: 4px 8px;
+        border-width: 1.5px;
+    }
+    
+    .lol {
+        margin: 15px;
+        margin-top: 100px;
+    }
+    
+    .ham {
+        margin-top: 20px;
+        padding: 15px;
+    }
+    
+    .ham h1 {
+        font-size: 18px;
+    }
+    
+    .ham span {
+        font-size: 12px;
+    }
+    
+    .homoch {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .hotoch {
+        width: 100%;
+    }
+    
+    .slider-container {
+        border-radius: 15px;
+    }
+    
+    .slides img {
+        height: 200px;
+    }
+    
+    .label {
+        font-size: 18px;
+    }
+    
+    h1[style*="padding-top: 40px"] {
+        padding-top: 30px !important;
+        font-size: 22px;
+    }
+    
+    .pokupki {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .ipoteka, .rassrochka, .trade {
+        width: 90%;
+        max-width: 280px;
+    }
+    
+    .ipoteka h3, .rassrochka h3, .trade h3 {
+        font-size: 20px;
+    }
+    
+    .cartochki {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .tovar {
+        width: 90%;
+        max-width: 300px;
+        margin: 5px;
+    }
+    
+    .faa {
+        width: 90%;
+        max-width: 280px;
+        font-size: 14px;
+        padding: 12px;
+    }
+    
+    .foo {
+        width: 90%;
+        max-width: 280px;
+        font-size: 14px;
+        padding: 12px;
+    }
+}
+
+/* ========== ОЧЕНЬ МАЛЕНЬКИЕ ЭКРАНЫ (360px) ========== */
+@media(max-width: 360px){
+    .container h1 {
+        font-size: 18px !important;
+    }
+    
+    .container h1 span {
+        font-size: 18px !important;
+    }
+    
+    .box {
+        font-size: 8px;
+        padding: 3px 6px;
+    }
+    
+    .ham h1 {
+        font-size: 16px;
+    }
+    
+    .slides img {
+        height: 150px;
+    }
+    
+    h1[style*="padding-top: 40px"] {
+        font-size: 18px;
+    }
+    
+    .ipoteka h3, .rassrochka h3, .trade h3 {
+        font-size: 18px;
+    }
+    
+    .tovar h5 {
+        font-size: 14px;
+    }
+}
